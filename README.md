@@ -1,109 +1,75 @@
-
 <div align="center">
 
-# 👋 Hi, I'm Laxmipriya Mishra
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00b36b&height=190&section=header&text=Laxmipriya%20Mishra&fontColor=ffffff&fontSize=44&fontAlignY=38" alt="Laxmipriya Mishra"/>
 
-### MERN Stack Developer | React.js Developer | MCA 2026
-
-Building modern, responsive and scalable web applications.
-
-<p>
-  <a href="https://github.com/Laxmipriya-coder">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/laxmipriyamishra/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://laxmipriya-protfolio.netlify.app">
-    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-  </a>
-</p>
-
-</div>
-
----
-
-## 💫 About Me
-
-I'm an aspiring software developer passionate about building intuitive user experiences and full-stack web applications.
-
-- 💻 Focused on **MERN Stack & Frontend Development**.
-- 🚀 Building practical web applications and AI-powered projects.
-- 🌱 Continuously improving my React.js, Node.js and backend development skills.
-- 🤝 Open to collaborating on innovative web development projects.
-- 🎯 Interested in writing clean, maintainable code and solving real-world problems.
-
----
-
-## 🛠️ Technical Skills
-
-| Category | Technologies |
-|---|---|
-| Frontend | HTML5, CSS3, JavaScript, React.js |
-| UI & Styling | Tailwind CSS, Bootstrap |
-| Backend | Node.js, Express.js, REST APIs |
-| Databases | MongoDB, MySQL, PostgreSQL |
-| Tools | Git, GitHub, Postman, VS Code |
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 AI Resume Builder
-Building an application to help users create professional resumes with AI-assisted features.
-
-### 💊 Medicine Quality Monitoring System
-A web application for managing medicine information, quality testing and reports.
-
-### 🛒 E-commerce Application
-A responsive shopping application with product management and frontend functionality.
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Laxmipriya-coder&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"/>
-
-<img width="49%" src="https://streak-stats.demolab.com?user=Laxmipriya-coder&theme=tokyonight&hide_border=true"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00D97E&center=true&vCenter=true&width=600&lines=%24+whoami;MERN+Stack+Developer;React.js+Developer;MCA+2026;Building+today%2C+improving+every+day" alt="Typing intro"/>
 
 <br/>
 
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Laxmipriya-coder&layout=compact&theme=tokyonight&hide_border=true"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00D97E)](https://laxmipriya-protfolio.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge)](https://www.linkedin.com/in/laxmipriyamishra/)
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00D97E)](https://github.com/Laxmipriya-coder)
+
+<img src="https://komarev.com/ghpvc/?username=Laxmipriya-coder&label=Profile+views&color=00b36b&style=flat-square" alt="Profile views"/>
 
 </div>
 
-## 📅 Contribution Activity
+## `> about_me`
+
+```javascript
+const laxmipriya = {
+  role: ["MERN Stack Developer", "React.js Developer"],
+  education: "MCA 2026",
+  focus: ["Full-stack web apps", "Frontend UX", "AI-powered projects"],
+  learning: ["React.js", "Node.js", "Backend development"],
+  values: ["Clean code", "Maintainability", "Real-world problem solving"],
+  openTo: "Collaborating on innovative web projects",
+};
+```
+
+## `> tech_stack`
 
 <div align="center">
 
-<img src="https://ghchart.rshah.org/70a5fd/Laxmipriya-coder" width="100%" alt="Contribution Graph"/>
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap"/>
+
+**Backend & Databases**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" alt="Node.js, Express, MongoDB, MySQL, PostgreSQL"/>
+
+**Tools**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Git, GitHub, Postman, VS Code"/>
 
 </div>
 
----
+## `> ls ./projects`
 
-## 🏆 GitHub Achievements
+| Project | What it does | Status |
+|:--|:--|:--|
+| 🤖 **AI Resume Builder** | Creates professional resumes with AI-assisted features | 🚧 In progress |
+| 💊 **Medicine Quality Monitoring System** | Manages medicine information, quality testing and reports | 📦 Project |
+| 🛒 **E-commerce Application** | Responsive shopping app with product management | 📦 Project |
+
+## `> git log --stats`
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Laxmipriya-coder&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4"/>
+<img src="https://streak-stats.demolab.com?user=Laxmipriya-coder&theme=github-dark-blue&hide_border=true&ring=00D97E&fire=00D97E&currStreakLabel=00D97E" alt="GitHub streak"/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Laxmipriya-coder&theme=github-compact&hide_border=true&color=00D97E&line=00D97E&point=ffffff&area=true" alt="Contribution activity graph"/>
 
 </div>
 
----
-
-## 🌐 Let's Connect
+## `> connect --with me`
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/laxmipriyamishra/)
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram)](https://www.instagram.com/kandhei.words/)
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube)](https://www.youtube.com/@laxmipriyamishra9997)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/laxmipriyamishra/)
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/kandhei.words/)
+[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@laxmipriyamishra9997)
 
-**Thanks for visiting my profile!**
+`while (alive) { learn(); build(); improve(); }`
 
-<i>Building today. Improving every day. Creating for tomorrow.</i>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00b36b,100:0d1117&height=100&section=footer" alt=""/>
 
 </div>
