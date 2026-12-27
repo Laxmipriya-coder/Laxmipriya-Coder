@@ -10,7 +10,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge)](https://www.linkedin.com/in/laxmipriyamishra/)
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00D97E)](https://github.com/Laxmipriya-coder)
 
-<img src="https://komarev.com/ghpvc/?username=Laxmipriya-coder&label=Profile+views&color=00b36b&style=flat-square" alt="Profile views"/>
 
 </div>
 
