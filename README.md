@@ -14,33 +14,13 @@
 
 </div>
 
-## `> about_me`
+💫 About Me:
+🔭 I’m currently working on MERN Stack and AI-based web projects  <br>👯 I’m looking to collaborate on Web Development projects  <br>🤝 I’m looking for help with backend development and deployment  <br>🌱 I’m currently learning Advanced React.js and Node.js  <br>💬 Ask me about HTML5, CSS3, JavaScript(ES6+),Bootstrap, React.js,Node.js, Express.js, SQL and MongoDB  <br>⚡ Fun fact: I enjoy creating clean and responsive user interfaces
 
-```javascript
-const laxmipriya = {
-  role: ["MERN Stack Developer", "React.js Developer"],
-  education: "MCA 2026",
-  focus: ["Full-stack web apps", "Frontend UX", "AI-powered projects"],
-  learning: ["React.js", "Node.js", "Backend development"],
-  values: ["Clean code", "Maintainability", "Real-world problem solving"],
-  openTo: "Collaborating on innovative web projects",
-};
-```
 
-## `> tech_stack`
+💻 Tech Stack:
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) 
 
-<div align="center">
-
-**Frontend**<br/>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Bootstrap"/>
-
-**Backend & Databases**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres" alt="Node.js, Express, MongoDB, MySQL, PostgreSQL"/>
-
-**Tools**<br/>
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode" alt="Git, GitHub, Postman, VS Code"/>
-
-</div>
 
 ## `> ls ./projects`
 
@@ -68,7 +48,10 @@ const laxmipriya = {
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/kandhei.words/)
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@laxmipriyamishra9997)
 
-`while (alive) { learn(); build(); improve(); }`
+`while (alive)
+{
+learn(); build(); improve(); 
+}`
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00b36b,100:0d1117&height=100&section=footer" alt=""/>
 
