@@ -47,11 +47,36 @@
 [![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/laxmipriyamishra55/)
 [![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@laxmipriyamishra9997)
 
-`while (coding) {
+
+<div align="center">
+
+<h2>⚡ THE MERN MINDSET</h2>
+
+<p><b>THINK • CODE • DEBUG • DEPLOY</b></p>
+
+</div>
+
+<div align="center">
+
+```javascript
+while (coding) {
     const idea = imagine();
     const project = build(idea);
-    project.debug().deploy().repeat();
-}`
+    project.debug()
+           .deploy()
+           .repeat();
+}
+```
+
+</div>
+
+
+<br/>
+
+*Turning imagination into interactive experiences.*
+
+</div>
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00b36b,100:0d1117&height=100&section=footer" alt=""/>
 
