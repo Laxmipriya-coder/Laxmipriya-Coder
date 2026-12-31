@@ -50,8 +50,6 @@
 
 <div align="center">
 
-<h2>⚡ THE MERN MINDSET</h2>
-
 <p><b>THINK • CODE • DEBUG • DEPLOY</b></p>
 
 </div>
